@@ -1,0 +1,4 @@
+* get_term_children() - Get the children terms of a given taxonomy term; loads templates\template-parts\terms\list.php
+* get_term_children_list() - Iterates through the list of children terms and returns appropriate information for display; loads templates\template-parts\terms\list-item.php
+* get_term_posts() - Returns a list of posts that are associated with a given term; loads templates\template-parts\posts\list.php
+* get_term_posts_list() - Iterates through the list of posts that are associated with a given term and returns appropriate information for display; loads templates\template-parts\posts\list-item.php
